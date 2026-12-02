@@ -1,8 +1,21 @@
 {
-  "version": "0.8.4",
-  "datum": "30.11.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.4.exe",
+  "version": "0.8.5",
+  "datum": "02.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.5.exe",
   "verlauf": [
+    {
+      "version": "0.8.5",
+      "datum": "02.12.2026",
+      "neu": [
+        "Amazon FBA: Karton-Etiketten-PDF aus Seller Central hineinziehen – Sendung, Kartons und Mengen werden erkannt, die Amazon-SKU wird dem Lagerartikel zugeordnet und gemerkt",
+        "Neue Spalte „davon Amazon FBA“ im Lager: zeigt, wie viel Ware bei Amazon liegt; Verkäufe über Amazon ziehen automatisch davon ab",
+        "eBay-Gebühren werden jetzt richtig als „Inland (19% USt)“ vorgeschlagen – eBay rechnet über die eBay GmbH (Deutschland) ab, nicht per Reverse-Charge",
+        "Schon als § 13b gebuchte eBay-Gebühren findet das Programm selbst und stellt sie mit einem Klick um (Hinweis auf der Startseite)",
+        "Ausgaben direkt im Programm korrigieren (Buchhaltung › Ausgaben ansehen & korrigieren) – ohne Excel, mit automatischer Sicherung",
+        "PDF-Einlesen robuster; bei Problemen zeigt das Programm den genauen Grund an"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.5.exe"
+    },
     {
       "version": "0.8.4",
       "datum": "30.11.2026",
