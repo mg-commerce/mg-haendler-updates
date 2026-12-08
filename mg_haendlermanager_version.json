@@ -1,8 +1,24 @@
 {
-  "version": "0.8.5",
-  "datum": "02.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.5.exe",
+  "version": "0.8.6",
+  "datum": "08.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.6.exe",
   "verlauf": [
+    {
+      "version": "0.8.6",
+      "datum": "08.12.2026",
+      "neu": [
+        "Rechnung hineinziehen statt abtippen: Datum, Betrag, Lieferant, Rechnungsnummer und Steuer werden übernommen – auch mehrere Rechnungen auf einmal",
+        "Schon gebuchte Rechnungen werden erkannt – nichts wird doppelt gebucht",
+        "Kategorie und Zahlungsweg merkt sich das Programm pro Lieferant",
+        "Amazon-Verkäufergebühren werden richtig als „Inland (19% USt)“ vorgeschlagen, alte Buchungen per Klick korrigierbar",
+        "Rechnungen ins Ausland mit eigenem Feld „Land“; Anschrift einfach einfügen (z. B. aus Shopify kopiert)",
+        "Rechnung vor dem Versand korrigieren – die alte Fassung wird aufbewahrt; vorhandene Rechnung zum Verkauf wird erkannt",
+        "Google-Bewertungs-QR-Code auf Rechnungen wieder sichtbar",
+        "Gruß auf Rechnungen je nach Anlass: Weihnachten, Jahreswechsel, Ostern (einstellbar)",
+        "Behoben: Grüner Punkt wurde als Reverse-Charge gelesen, Produktfotos von Farbvarianten überschrieben sich, lange Artikelnamen waren abgeschnitten"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.6.exe"
+    },
     {
       "version": "0.8.5",
       "datum": "02.12.2026",
