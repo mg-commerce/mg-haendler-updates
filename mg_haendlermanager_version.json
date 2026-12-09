@@ -1,8 +1,23 @@
 {
-  "version": "0.8.6",
-  "datum": "08.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.6.exe",
+  "version": "0.8.7",
+  "datum": "09.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.7.exe",
   "verlauf": [
+    {
+      "version": "0.8.7",
+      "datum": "09.12.2026",
+      "neu": [
+        "Shopify direkt anbinden: Bestellungen, Artikel und Shopify-Payments-Gebühren mit einem Klick abrufen – ohne CSV-Export (Anleitung mit Link zum Shopify Dev Dashboard im Programm)",
+        "Der Shopify-Tarif wird erkannt; bei Basic/Starter kommt die Rechnungsanschrift über den Shopify-CSV-Export, der sie jetzt auch übernimmt – die Rechnung ist dann vorausgefüllt",
+        "Import: „Neue Berichte im Download-Ordner suchen“ – eBay-, Shopify- und PayPal-Berichte werden am Inhalt erkannt und mit einem Klick geöffnet",
+        "Verkauf stornieren oder erstatten (Retouren): Minus-Buchung im Monat der Erstattung, Gutschrift mit Bezug auf die Rechnung, Ware auf Wunsch zurück ins Lager",
+        "Rechnungsübersicht mit Status (gültig, storniert, fehlt); nicht verschickte Rechnungen mit Stempel „STORNIERT“ sauber ungültig machen",
+        "Gleiche Bestellnummer wird erkannt – keine zweite Rechnungsnummer für dieselbe Bestellung",
+        "Versandlabel und weitere Belege direkt im Rechnungs-Generator beim Verkauf ablegen; Produktbild auf der Rechnung auch bei abweichendem eBay-Titel",
+        "Compliance: Marktplatz-Spickzettel für Amazon, Shopify und eBay (EPR-Nummern, Hersteller, verantwortliche Person) mit Ihren Daten zum Kopieren; GPSR-Datenblatt mit einem Klick im Produkt-Tresor ablegen"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.7.exe"
+    },
     {
       "version": "0.8.6",
       "datum": "08.12.2026",
