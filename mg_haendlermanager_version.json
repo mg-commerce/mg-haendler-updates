@@ -1,8 +1,24 @@
 {
-  "version": "0.8.8",
-  "datum": "12.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.8.exe",
+  "version": "0.8.9",
+  "datum": "20.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.9.exe",
   "verlauf": [
+    {
+      "version": "0.8.9",
+      "datum": "20.12.2026",
+      "neu": [
+        "Neu: „📥 Eingang“ ganz oben in der Seitenleiste – alle Dateien an einer Stelle hineinziehen: Berichte von eBay, Shopify, PayPal und Amazon, Rechnungen (PDF oder E-Rechnung), Belegfotos, eBay-Dokumente, Amazon-Bestandsberichte und Karton-Etiketten. Das Programm erkennt jede Datei am Inhalt und schlägt die Buchung vor",
+        "Eigene Rechnungen an Kunden werden erkannt und nicht als Ausgabe gebucht",
+        "Rechnungen Ihrer Warenlieferanten: Ausgabe mit Kategorie „Wareneinkauf“ und zusätzlich als Einkauf mit Lagerzugang – mit Sperre gegen doppelte Übernahme",
+        "„Was fehlt noch?“ im Eingang: fehlende Monatsrechnungen, Belege und Verkaufsberichte auf einen Blick",
+        "Amazon-Zahlungsbericht importieren: Verkäufe mit Verkaufsgebühren, FBA-Gebühr und Erstattungen",
+        "Amazon FBA: Verkäufe werden nicht mehr doppelt abgezogen, wenn der Bestandsabgleich sie schon enthält",
+        "eBay: Auszahlungen und Rücklagen zählen nicht mehr als Kosten; Gebühren-Gutschrift bei Rückerstattungen richtig verrechnet",
+        "Import-Vorschau breiter, Spalten verstellbar, voller Artikeltitel",
+        "Die bisherigen Wege (Import, Ausgabe erfassen, Lager) gibt es weiterhin"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.9.exe"
+    },
     {
       "version": "0.8.8",
       "datum": "12.12.2026",
