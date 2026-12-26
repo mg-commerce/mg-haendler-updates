@@ -1,8 +1,22 @@
 {
-  "version": "0.8.9",
-  "datum": "20.12.2026",
-  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.9.exe",
+  "version": "0.8.10",
+  "datum": "26.12.2026",
+  "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.10.exe",
   "verlauf": [
+    {
+      "version": "0.8.10",
+      "datum": "26.12.2026",
+      "neu": [
+        "Neu: Schutz vor Doppelbuchungen – das Programm erkennt an der Bestellnummer, dass eine Rechnung zu einer schon gebuchten Ausgabe gehört. Mit „Beleg an Ausgabe hängen“ ersetzt die echte Rechnung die Bestellübersicht, ohne zweite Buchung",
+        "Bestellübersichten werden als „[Rechnung folgt]“ gebucht und bleiben im Monatsabschluss offen, bis die Rechnung da ist",
+        "Neu: Steuerfall „Inland (7% USt)“. Bisher wurde bei „Inland“ immer mit 19 % gerechnet. Wichtig bei Regelbesteuerung: Unter Finanzen › UStVA & Zahllast zeigt das Programm PDF-Rechnungen mit 7 %, die mit 19 % gebucht sind – bitte prüfen",
+        "Hinweis, wenn auf einem Beleg 7 % und 19 % stehen",
+        "Rechnungen besser gelesen: Datum mit Strichen, PayPal und DHL nicht mehr als Lieferant bei „Zahlungsart PayPal“ oder „Versand mit DHL“, Alibaba-Betrag, Zollrechnungen von Paketdiensten",
+        "Behoben: Bei zwei Belegen mit gleichem Dateinamen konnten die Werte des ersten stehen bleiben",
+        "Behoben: Warenlieferanten werden am ganzen Namen erkannt, nicht mehr nur am ersten Wort"
+      ],
+      "download": "https://raw.githubusercontent.com/mg-commerce/mg-haendler-updates/main/setups/MG_Haendlermanager_Setup_v0.8.10.exe"
+    },
     {
       "version": "0.8.9",
       "datum": "20.12.2026",
